@@ -87,6 +87,6 @@ Together, they form a distributed intelligence that continuously discovers, buil
 
 **That’s the power of Kithrail.**
 
-**[Explore the source](https://github.com/ConfluxLabs/conflux)** · **[Get started](https://github.com/ConfluxLabs/conflux/blob/main/docs/getting-started.md)**
+**[Explore the source](https://github.com/KithrailLabs/kithrail)** · **[Get started](https://github.com/KithrailLabs/kithrail/blob/main/docs/getting-started.md)**
 
 Follow **Kithrail Labs** on GitHub for demos and release updates.
