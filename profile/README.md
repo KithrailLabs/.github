@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./kithrail.svg#live">
-    <img src="./kithrail.svg" width="100%" alt="Kithrail agents connect computers and hosted AI providers in a peer-to-peer team.">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./kithrail-team.svg#live">
+    <img src="./kithrail-team.svg" width="100%" alt="Kithrail agents connect computers and hosted AI providers in a peer-to-peer team.">
   </picture>
 </p>
 
